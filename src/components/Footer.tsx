@@ -16,8 +16,8 @@ type FooterImage = { src: string; alt: string };
 // Mirrors Hero.tsx's own backdrop photo, so the homepage footer reads as a
 // continuation of the same hero rather than an unrelated image.
 const HOME_IMAGE: FooterImage = {
-  src: "/images/photo-1758846946188-12316e71c680.jpg",
-  alt: "Detail view of a glass and steel building facade with an exposed staircase structure, next to a textured concrete block building",
+  src: "/images/photo-1639714795431-4fa80446ba2d.jpg",
+  alt: "Low-angle view of a glass skyscraper under construction, tower crane still mounted on top, against a clear blue sky",
 };
 
 // Mirrors the construction-site photo on the About page.

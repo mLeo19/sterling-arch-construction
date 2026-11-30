@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     description: site.tagline,
     url: site.url,
     siteName: site.name,
-    images: [{ url: "/images/photo-1758846946188-12316e71c680.jpg" }],
+    images: [{ url: "/images/photo-1639714795431-4fa80446ba2d.jpg" }],
     locale: "en_US",
     type: "website",
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: site.name,
     description: site.tagline,
-    images: ["/images/photo-1758846946188-12316e71c680.jpg"],
+    images: ["/images/photo-1639714795431-4fa80446ba2d.jpg"],
   },
 };
 
